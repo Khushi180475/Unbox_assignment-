@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+dist/
+build/
+.vscode/
+.idea/
+*.log
+mysql_data/
